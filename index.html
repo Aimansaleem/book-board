@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book & Board</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Book & Board</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#offers">Offers</a>
+           <a href="#destinations">Destinations</a>
+            <a href="#branches">Branches</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="search-section">
+            <h2>Find Your Perfect Getaway</h2>
+            <p>Discover flights, hotels and holiday packages for your next trip.</p>
+          <form onsubmit="searchHoliday(event)">
+           
+    <label for="destination">Destination</label>
+    <input type="text" id="destination" name="destination">
+
+    <label for="checkin">Check-in</label>
+    <input type="date" id="checkin" name="checkin">
+
+    <label for="checkout">Check-out</label>
+    <input type="date" id="checkout" name="checkout">
+
+    <label for="guests">Guests</label>
+    <input type="number" id="guests" name="guests" min="1">
+
+    <button type="submit">Search</button>
+
+              </form>
+        </section>
+
+   <section id="offers" class="featured-offers">
+
+   <h2>Featured Offers</h2>
+<p>Discover some of our latest holiday deals.</p>
+
+<div class="offer-container">
+
+    <article class="offer-card">
+         <img src="spain.jpg" alt="Barcelona holiday destination">
+        <h3>Barcelona, Spain</h3>
+    <p>7 nights</p>
+    <p>Hotel and flights included</p>
+    <p>From £599 per person</p>
+    <button onclick="showBarcelona()">View Deal</button>
+
+<div id="barcelona-details" style="display: none;">
+    <p><strong>Package details:</strong></p>
+    <p>Return flights from Birmingham</p>
+    <p>7 nights hotel accommodation</p>
+    <p>Breakfast included</p>
+    <p>Price: £599 per person</p>
+</div>
+</article>
+          <article class="offer-card">
+               <img src="turkey.jpg" alt="Barcelona holiday destination">
+    <h3>Antalya, Turkey</h3>
+    <p>7 nights</p>
+    <p>Hotel and flights included</p>
+    <p>From £699 per person</p>
+    <button onclick="showAntalya()">View Deal</button>
+
+<div id="antalya-details" style="display: none;">
+    <p><strong>Package details:</strong></p>
+    <p>Return flights from Birmingham</p>
+    <p>7 nights hotel accommodation</p>
+    <p>Breakfast included</p>
+    <p>Price: £699 per person</p>
+</div>
+</article>
+            <article class="offer-card">
+        <img src="dubai.jpg" alt="Barcelona holiday destination">         
+    <h3>Dubai, UAE</h3>
+    <p>7 nights</p>
+    <p>Hotel and flights included</p>
+    <p>From £1100 per person</p>
+    <button onclick="showDubai()">View Deal</button>
+
+<div id="dubai-details" style="display: none;">
+    <p><strong>Package details:</strong></p>
+    <p>Return flights from Birmingham</p>
+    <p>7 nights hotel accommodation</p>
+    <p>Breakfast included</p>
+    <p>Price: £1100 per person</p>
+</div>
+</article>
+        </div>
+
+</section>
+        
+        <section id="destinations">
+    <h2>Popular Destinations</h2>
+    <p>Explore some of our most popular holiday destinations.</p>
+
+    <div class="destination-container">
+
+        <article class="destination-card">
+            <h3>Spain</h3>
+            <p>Enjoy beautiful beaches, vibrant cities and warm weather.</p>
+        </article>
+
+        <article class="destination-card">
+            <h3>Turkey</h3>
+            <p>Discover stunning coastlines, historic attractions and great resorts.</p>
+        </article>
+
+        <article class="destination-card">
+            <h3>UAE</h3>
+            <p>Experience modern cities, luxury attractions and year-round sunshine.</p>
+        </article>
+
+    </div>
+</section>
+        
+        <section id="branches">
+    <h2>Our Branches</h2>
+    <p>Visit one of our Book & Board branches for help planning your next holiday.</p>
+
+    <div class="branch-container">
+
+        <article class="branch-card">
+            <h3>London</h3>
+            <p>25 Oxford Street, London</p>
+            <p>Monday - Saturday: 9:00am - 6:00pm</p>
+        </article>
+
+        <article class="branch-card">
+            <h3>Birmingham</h3>
+            <p>18 New Street, Birmingham</p>
+            <p>Monday - Saturday: 9:00am - 6:00pm</p>
+        </article>
+
+        <article class="branch-card">
+            <h3>Manchester</h3>
+            <p>42 Market Street, Manchester</p>
+            <p>Monday - Saturday: 9:00am - 6:00pm</p>
+        </article>
+        <article class="branch-card">
+    <h3>Leeds</h3>
+    <p>30 Briggate, Leeds</p>
+    <p>Monday - Saturday: 9:00am - 6:00pm</p>
+</article>
+
+    </div>
+</section>
+        <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Need help planning your holiday? Get in touch with our team.</p>
+
+  <form onsubmit="sendMessage(event)">
+
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+
+</form>
+
+    <p>Email: enquiries@bookandboard.co.uk</p>
+    <p>Telephone: 020 1234 5678</p>
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Book & Board</p>
+    </footer>
+<script>
+function showBarcelona() {
+    let details = document.getElementById("barcelona-details");
+    let button = document.getElementById("barcelona-button");
+
+    if (details.style.display === "none") {
+        details.style.display = "block";
+        button.textContent = "Hide Deal";
+    } else {
+        details.style.display = "none";
+        button.textContent = "View Deal";
+    }
+}
+
+ function showAntalya() {
+    let details = document.getElementById("antalya-details");
+    let button = document.getElementById("antalya-button");
+
+    if (details.style.display === "none") {
+        details.style.display = "block";
+        button.textContent = "Hide Deal";
+    } else {
+        details.style.display = "none";
+        button.textContent = "View Deal";
+    }
+}
+function showDubai() {
+    let details = document.getElementById("dubai-details");
+    let button = document.getElementById("dubai-button");
+
+    if (details.style.display === "none") {
+        details.style.display = "block";
+        button.textContent = "Hide Deal";
+    } else {
+        details.style.display = "none";
+        button.textContent = "View Deal";
+    }
+}
+    function searchHoliday(event) {
+        event.preventDefault();
+
+    let destination = document.getElementById("destination").value;
+    let checkin = document.getElementById("checkin").value;
+    let checkout = document.getElementById("checkout").value;
+    let guests = document.getElementById("guests").value;
+
+    alert(
+        "You searched for " + destination +
+        " for " + guests + " guest(s)." +
+        "\nCheck-in: " + checkin +
+        "\nCheck-out: " + checkout
+    );
+    }
+    function sendMessage(event) {
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let message = document.getElementById("message").value;
+
+    alert("Thank you " + name + ". Your message has been sent.");
+}
+    
+    </script>
+    
+</body>
+
+</html>

@@ -1,0 +1,287 @@
+/* Basic page styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #A65F68;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 15px 0;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Search section */
+.search-section {
+    background-color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.search-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+/* Contact section */
+#contact {
+    background-color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+#contact form {
+    max-width: 500px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+#contact label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+#contact button {
+    margin-top: 15px;
+    background-color: #A65F68;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background-color: #145b82;
+}
+
+/* Footer */
+footer {
+    background-color: #A65F68;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsive design for tablets and mobile devices */
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .search-section {
+        padding: 30px 15px;
+    }
+
+    .search-section form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-section input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .offer-card,
+    .destination-card,
+    .branch-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+.search-section p {
+    margin-bottom: 25px;
+}
+
+/* Search form */
+.search-section form {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.search-section label {
+    font-weight: bold;
+}
+
+.search-section input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.search-section button {
+    padding: 11px 20px;
+    background-color: #A65F68;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.search-section button:hover {
+    background-color: #145b82;
+}
+
+/* Featured offers */
+.featured-offers {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.featured-offers h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.offer-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.offer-card {
+    background-color: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.offer-card h3 {
+    margin-top: 0;
+    color: #A65F68;
+}
+
+.offer-card button {
+    background-color: #A65F68;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.offer-card button:hover {
+    background-color: #145b82;
+}
+
+/* Popular destinations */
+#destinations {
+    background-color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#destinations h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.destination-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.destination-card {
+    background-color: #f5f5f5;
+    width: 280px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.destination-card h3 {
+    color: #A65F68;
+    margin-top: 0;
+}
+
+/* Branches */
+#branches {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#branches h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.branch-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.branch-card {
+    background-color: white;
+    width: 240px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.branch-card h3 {
+    color: #A65F68;
+    margin-top: 0;
+}
+.offer-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+}
